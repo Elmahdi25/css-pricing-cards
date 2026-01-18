@@ -1,0 +1,70 @@
+ body {
+            font-family: Sono, Arial;
+        }
+
+        .container {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .pricing-container {
+            border-radius: 10px;
+            text-align: center;
+            font-size: 1rem;
+            padding: 20px;
+            background-color: #f2f2f2;
+            flex: 1;
+            max-width: 400px;
+        }
+
+        .pricing-container:hover {
+            max-width: 420px;
+            transition: max-width 0.3s;
+        }
+
+        .subscription-title {
+            font-weight: bold;
+            font-size: larger;
+            margin-bottom: 10px;
+        }
+
+        .subscription-price {
+            font-weight: bold;
+            font-size: 3rem;
+        }
+
+        .features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+
+        .sign-up-btn {
+            color: white;
+            background-color: #ff6600;
+            border: none;
+            padding: 12px 30px;
+            font-size: large;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .sign-up-btn:hover {
+            background-color: rgb(164, 161, 161);
+        }
+
+        @media (max-width:1250px) {
+            .container {
+                display: flex;
+                flex-direction: column;
+                height: 100%;
+            }
+        }
